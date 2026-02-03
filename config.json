@@ -1,0 +1,28 @@
+{
+  "telegram_token": "TELEGRAM_BOT_TOKEN",
+  "chat_id": "CHAT_ID",
+  "port": "4000",
+  "messages": {
+    "_notice": "Delete messages block if you want English language",
+    "dota_started": "🟢 <b>Dota 2 запущена!</b>",
+    "match_found": "🔥 <b>Матч найден!</b> (ID: %s)",
+    "match_loading": "загрузка...",
+    "draft_started": "⚔️ <b>Драфт начался!</b>",
+    "game_started": "🚀 <b>Игра началась!</b>",
+    "game_over_radiant": "🏁 <b>Игра окончена.</b>\n🏆 <b>Победа Radiant!</b>",
+    "game_over_dire": "🏁 <b>Игра окончена.</b>\n🏆 <b>Победа Dire!</b>",
+    "game_outcome_victory": "🎉 <b>Победа %s!</b>",
+    "game_outcome_defeat": "💔 <b>Поражение %s.</b>",
+    "game_over_generic": "🏁 <b>Игра окончена.</b>",
+    "hero_pick": "⚡ %s пик: %s",
+    "draft_ended": "🏁 <b>Драфт окончен. Составы:</b>\n",
+    "no_data": "• (Нет данных)\n",
+    "header_radiant": "<b>🌳 RADIANT:</b>\n",
+    "header_dire": "\n<b>🌋 DIRE:</b>\n",
+    "console_app_start": "🎮 Dota 2 GSI Bot v1.0 запущен на порту %s",
+    "console_waiting": "Ожидание данных от Dota 2...",
+    "console_new_match": "🔥 Новый матч: %s",
+    "console_dota_closed": "💤 Дота закрыта или не активна.",
+    "console_config_warn": "⚠️ config.json не найден. Использую порт 4000."
+  }
+}
